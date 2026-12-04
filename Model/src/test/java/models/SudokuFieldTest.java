@@ -1,10 +1,11 @@
 package models;
 
 import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-
 import org.junit.jupiter.api.Test;
 
+import sudoku.model.exceptions.SudokuFieldComparisonException;
 import sudoku.model.models.SudokuField;
 
 public class SudokuFieldTest {
@@ -25,6 +26,17 @@ public class SudokuFieldTest {
             assertTrue(field2.compareTo(field1) > 0);
             assertTrue(field3.compareTo(field2) > 0);
             assertTrue(field3.compareTo(field1) > 0);
+        });
+    }
+
+
+
+    @Test 
+    void testSudokuFieldComparisonExceptionThrow() {
+        SudokuField field = new SudokuField(1);
+
+        assertThrows(SudokuFieldComparisonException.class, () -> {
+            field.compareTo(null);
         });
     }
 }

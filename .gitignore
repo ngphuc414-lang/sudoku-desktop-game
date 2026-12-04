@@ -30,3 +30,12 @@ replay_pid*
 DaoProject
 ModelProject
 ViewProject
+.idea/compiler.xml
+.idea/encodings.xml
+.gitignore
+.idea/jarRepositories.xml
+.idea/misc.xml
+.idea/vcs.xml
+.idea/workspace.xml
+Dao/.idea/workspace.xml
+JdbcDao/sudoku.db
